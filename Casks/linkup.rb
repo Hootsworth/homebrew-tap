@@ -1,9 +1,9 @@
 cask "linkup" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.0.0"
-  sha256 arm:   "80e2660a7e67e1ca792a46c69764c2ffae168b2d8099372494a8e2de23e0afe2",
-         intel: "5b306a1b798fad65db2ee4ba0fee9093297223fe12974cf6ddc8be52cb1c3eea"
+  version "1.1.0"
+  sha256 arm:   "3fdc57061ed07f01d8b4512161aa7c03bc1028426d4f5b06131e56a2ecb209b0",
+         intel: "efd6e4001b18df3014d0c6e2321923caaa866e8308005ccbd0439ca86c360343"
 
   url "https://github.com/Hootsworth/LinkUp/releases/download/v#{version}/LinkUp_#{arch}.dmg"
   name "LinkUp"
